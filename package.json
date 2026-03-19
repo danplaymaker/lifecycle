@@ -1,0 +1,29 @@
+{
+  "name": "lifecycle-seminar-orchestration",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "trigger:dev": "trigger dev"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "@trigger.dev/sdk": "^3.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "tsx": "^4.16.0",
+    "vitest": "^2.0.0",
+    "vercel": "^37.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
